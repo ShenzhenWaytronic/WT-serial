@@ -1,0 +1,55 @@
+# Arduino library template - .gitignore
+# This file should be committed to git for team sharing
+# 本文件需提交到 git，供团队共用
+
+# 编译产物 / Build output
+*.o
+*.obj
+*.elf
+*.lst
+*.hex
+*.bin
+*.map
+
+# 可执行文件与二进制 / Executables and binaries
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+
+# 工具自动下载的依赖 / Auto-downloaded toolchain
+# arduino_init.py 会自动下载 arduino-cli，无需入库
+arduino-tool/arduino-cli/
+
+# Python 产物 / Python artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+
+# 构建目录 / Build directories
+build/
+.cache/
+
+# 临时文件 / Temporary files
+*.tmp
+*.bak
+*~
+
+# 系统文件 / OS files
+.DS_Store
+Thumbs.db
+
+# IDE 文件 / IDE files
+.vscode/
+.idea/
+
+# AI 工具本地状态 / Local AI tooling state
+.dsh/
+.claude/settings.local.json
+
+# 其他 / Misc
+*.zip

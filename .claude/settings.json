@@ -1,0 +1,14 @@
+{
+  "skills": {
+    "arduino": {
+      "description": "Arduino 编译下载工具",
+      "path": ".claude/skills/arduino/SKILL.md",
+      "commands": [
+        "arduino 编译",
+        "arduino 下载",
+        "编译 arduino",
+        "上传 arduino"
+      ]
+    }
+  }
+}
