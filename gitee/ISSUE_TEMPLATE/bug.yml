@@ -1,0 +1,57 @@
+name: 🐞 提交技术问题 / Bug反馈
+description: 请按表单填写，有助于唯创知音 FAE 工程师快速为您定位问题。
+title: "[问题反馈]: "
+labels: ["需要技术支持"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢您使用唯创知音的产品！为了最快解决您的问题，请尽量详细填写以下信息。
+  - type: dropdown
+    id: module_type
+    attributes:
+      label: 1. 您使用的模块/芯片型号
+      options:
+        - WT2003H
+        - WT3000T
+        - WT4203A
+        - WT588F
+        - 其他（请在下方描述中说明）
+    validations:
+      required: true
+  - type: input
+    id: mcu_type
+    attributes:
+      label: 2. 您的主控设备或开发环境
+      description: 例如：Arduino Uno、STM32F103、ESP32 等
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: 3. 问题现象描述
+      description: 请简述您遇到了什么问题（如：不出声、串口乱码、无法通信等）
+    validations:
+      required: true
+  - type: textarea
+    id: code_snippet
+    attributes:
+      label: 4. 关键代码片段
+      description: 请粘贴出问题的代码片段。
+      render: cpp
+    validations:
+      required: false
+  - type: textarea
+    id: attachments
+    attributes:
+      label: 5. 附件/截图（选填）
+      description: 您可以直接将【接线照片】或【报错截图】拖拽到此处上传。
+    validations:
+      required: false
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: 确认事项
+      options:
+        - label: 我已查阅过 README 中的常见问题（FAQ）自查清单。
+          required: true
