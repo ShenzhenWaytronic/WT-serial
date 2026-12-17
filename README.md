@@ -250,4 +250,4 @@ Constants: `TOF_WORK_HIGH_SPEED/LOW_POWER/DEEP_SLEEP`, `TOF_LP_250MS~TOF_LP_1000
 This project is open-sourced under the [MIT License](LICENSE).
 
 
-Copyright (c) 2025-2026 Shenzhen Waytronic Electronic Co., Ltd. 
+Copyright (c) 2025-2026 Shenzhen Waytronic Electronic Co., Ltd.(深圳唯创知音电子有限公司)
